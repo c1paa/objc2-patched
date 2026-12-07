@@ -15,4 +15,4 @@ To update to a new objc2 version: copy the crates from `~/.cargo/registry/src/*/
 in the feature table of each `Cargo.toml` (the key, and every `"…"` / `"crate/…"` that mentions it) and in every
 `feature = "…"` in `src/`.
 
-Original code: https://github.com/madsmtm/objc2, license MIT, as stated in each Cargo.toml.
+Original code: https://github.com/madsmtm/objc2, licenses as stated in each Cargo.toml (MIT, or Zlib OR Apache-2.0 OR MIT).
